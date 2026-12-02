@@ -24,4 +24,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-The Android, Proxmox, WireGuard, OpenWrt, FFmpeg and Gemini glyphs come from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). All logos are trademarks of their respective owners.
+The Android, Proxmox, WireGuard, OpenWrt, YOLO, FFmpeg and Gemini glyphs come from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). All logos are trademarks of their respective owners.

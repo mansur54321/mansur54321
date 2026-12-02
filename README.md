@@ -71,6 +71,7 @@
 
 <p>
   <img src="assets/icons/pytorch.svg" width="44" height="44" alt="PyTorch" title="PyTorch">
+  <img src="assets/icons/yolo.svg" width="44" height="44" alt="YOLO" title="YOLO">
   <img src="assets/icons/opencv.svg" width="44" height="44" alt="OpenCV" title="OpenCV">
   <img src="assets/icons/ffmpeg.svg" width="44" height="44" alt="FFmpeg" title="FFmpeg">
   <img src="assets/icons/gemini.svg" width="44" height="44" alt="Gemini API" title="Gemini API">
